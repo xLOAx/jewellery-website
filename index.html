@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Jewels</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <h1 id="home">Luna Jewels</h1>
+
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    </nav>
+
+    <p>Timeless jewellery for everyday elegance.</p>
+
+
+<h2 id="collection">Our Collection</h2>
+
+<div class="products">
+
+    <div class="product">
+        <img src="images/ring.jpg" alt="Gold Ring">
+        <h3>Gold Ring</h3>
+        <p>£15.00</p>
+
+        <button onclick="toggleDetails('ring-details', this)">
+            View Details
+        </button>
+
+        <p id="ring-details" hidden>
+            An elegant gold ring, perfect for everyday
+            wear and special occasions.
+        </p>
+    </div>
+
+    <div class="product">
+        <img src="images/necklace.jpg" alt="Gold Necklace">
+        <h3>Gold Necklace</h3>
+        <p>£25.00</p>
+
+        <button onclick="toggleDetails('necklace-details', this)">
+            View Details
+        </button>
+
+        <p id="necklace-details" hidden>
+            A delicate gold necklace designed to complement
+            any outfit with a touch of elegance.
+        </p>
+    </div>
+
+    <div class="product">
+        <img src="images/earrings.jpg" alt="Gold Earrings">
+        <h3>Gold Earrings</h3>
+        <p>£18.00</p>
+
+        <button onclick="toggleDetails('earrings-details', this)">
+            View Details
+        </button>
+
+        <p id="earrings-details" hidden>
+            Stylish gold hoop earrings, ideal for everyday
+            wear and special occasions.
+        </p>
+    </div>
+
+</div>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Luna Jewels offers affordable and elegant jewellery
+        designed for everyday wear and special occasions.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@lunajewels.example</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Luna Jewels. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
